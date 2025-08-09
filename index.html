@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clima Actual</title>
+  <link rel="stylesheet" href="./public/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bg-primary text-white text-center p-3">
+    <h1>Datos del clima de Hoy.</h1>
+  </header>
+
+  <main class="container my-4">
+    <div class="row justify-content-center">
+    <div class="col-md-6">
+        <input type="text" id="ciudad" class="form-control mb-3" placeholder="Escribe una ciudad">
+        <button id="buscar" class="btn btn-success w-100">Buscar Clima</button>
+      </div>
+    </div>
+    <div id="resultado" class="row mt-4 justify-content-center"></div>
+  </main>
+
+  <footer class="bg-light text-center p-2">
+    <p>- Agosto Del 2025</p>
+  </footer>
+
+  <script src="./public/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
